@@ -1,0 +1,1 @@
+ls: /not_a_real_path: No such file or directory
